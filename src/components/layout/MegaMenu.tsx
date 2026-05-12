@@ -24,7 +24,7 @@ export default function MegaMenu({ open, onClose }: Props) {
         className="fixed inset-0 z-40 bg-black/20"
         onClick={onClose}
       />
-      <div className="absolute left-0 right-0 top-full z-50 bg-white border-b border-border shadow-xl">
+      <div className="absolute left-0 right-0 top-full z-50 bg-white border-b border-border shadow-xl dark:bg-slate-800 dark:border-slate-700">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8">
             {categories.map((cat) => (

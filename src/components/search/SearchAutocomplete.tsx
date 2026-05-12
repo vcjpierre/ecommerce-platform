@@ -71,10 +71,10 @@ export default function SearchAutocomplete({ onNavigate }: Props) {
         onFocus={() => setOpen(true)}
         onKeyDown={onKey}
         placeholder="Search products..."
-        className="w-full pl-10 pr-4 py-2.5 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-brand/20 bg-white"
+        className="w-full pl-10 pr-4 py-2.5 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-brand/20 bg-white dark:bg-slate-800 dark:border-slate-700"
       />
       {open && query.trim() && (
-        <div className="absolute top-full mt-1 left-0 right-0 bg-white border border-border rounded-lg shadow-xl z-50 max-h-80 overflow-y-auto">
+        <div className="absolute top-full mt-1 left-0 right-0 bg-white border border-border rounded-lg shadow-xl z-50 max-h-80 overflow-y-auto dark:bg-slate-800 dark:border-slate-700">
           {results.length > 0 ? (
             results.map((p, i) => (
               <button

@@ -42,7 +42,7 @@ export default function SizeSelector({ sizes, selected, onChange }: Props) {
           onClick={() => setGuideOpen(false)}
         >
           <div
-            className="bg-white rounded-xl p-6 max-w-md w-full shadow-xl"
+            className="bg-white rounded-xl p-6 max-w-md w-full shadow-xl dark:bg-slate-800 dark:border dark:border-slate-700"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between mb-4">

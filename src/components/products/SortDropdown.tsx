@@ -17,7 +17,7 @@ export default function SortDropdown({ value, onChange }: Props) {
     <select
       value={value}
       onChange={(e) => onChange(e.target.value as SortOption)}
-      className="border border-border rounded-lg px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand/20 cursor-pointer"
+      className="border border-border rounded-lg px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand/20 cursor-pointer dark:bg-slate-800 dark:border-slate-700"
     >
       {options.map((o) => (
         <option key={o.value} value={o.value}>

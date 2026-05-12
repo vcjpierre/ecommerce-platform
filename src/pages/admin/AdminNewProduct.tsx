@@ -64,7 +64,7 @@ export default function AdminNewProduct() {
           <div>
             <label className="text-sm font-medium text-brand block mb-1">Category</label>
             <select value={form.category} onChange={set("category")}
-              className="w-full border border-border rounded-lg px-3 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand/20"
+               className="w-full border border-border rounded-lg px-3 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand/20 dark:bg-slate-800 dark:border-slate-700"
             >
               {categoriesList.map((c) => (
                 <option key={c} value={c}>{c}</option>

@@ -35,7 +35,7 @@ export default function AdminOrders() {
           <select
             value={statusFilter}
             onChange={(e) => { setStatusFilter(e.target.value); setPage(1); }}
-            className="border border-border rounded-lg px-3 py-1.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand/20"
+            className="border border-border rounded-lg px-3 py-1.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand/20 dark:bg-slate-800 dark:border-slate-700"
           >
             <option value="all">All Status</option>
             <option value="pending">Pending</option>
@@ -47,7 +47,7 @@ export default function AdminOrders() {
           <select
             value={dateSort}
             onChange={(e) => setDateSort(e.target.value)}
-            className="border border-border rounded-lg px-3 py-1.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand/20"
+            className="border border-border rounded-lg px-3 py-1.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand/20 dark:bg-slate-800 dark:border-slate-700"
           >
             <option value="newest">Newest</option>
             <option value="oldest">Oldest</option>

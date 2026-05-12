@@ -21,7 +21,7 @@ export default function RecentlyViewed() {
             <Link
               key={p.id}
               to={`/products/${p.id}`}
-              className="group flex flex-col bg-white rounded-lg border border-border overflow-hidden transition-shadow hover:shadow-lg"
+              className="group flex flex-col bg-white rounded-lg border border-border overflow-hidden transition-shadow hover:shadow-lg dark:bg-slate-800 dark:border-slate-700"
             >
               <div className="aspect-[4/5] bg-surface overflow-hidden">
                 <img

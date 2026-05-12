@@ -29,7 +29,7 @@ export default function StatsCard({ label, value, icon }: Props) {
   };
 
   return (
-    <div className="bg-white border border-border rounded-xl p-5 flex items-center gap-4">
+    <div className="bg-white border border-border rounded-xl p-5 flex items-center gap-4 dark:bg-slate-800 dark:border-slate-700">
       {icon && (
         <div className="w-10 h-10 rounded-lg bg-brand/5 text-brand flex items-center justify-center shrink-0">
           {icons[icon]}

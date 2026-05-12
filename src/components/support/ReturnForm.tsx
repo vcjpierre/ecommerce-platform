@@ -65,7 +65,7 @@ export default function ReturnForm({ order }: Props) {
       <select
         value={reason}
         onChange={(e) => setReason(e.target.value)}
-        className="w-full border border-border rounded-lg px-3 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand/20"
+        className="w-full border border-border rounded-lg px-3 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand/20 dark:bg-slate-800 dark:border-slate-700"
       >
         {reasons.map((r) => (
           <option key={r} value={r}>{r}</option>

@@ -82,7 +82,7 @@ export default function ShippingForm({ value, onChange, errors }: Props) {
           <select
             value={value.state}
             onChange={set("state")}
-            className={`w-full border rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand/20 bg-white ${errors.state ? "border-red-400" : "border-border"}`}
+            className={`w-full border rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand/20 bg-white dark:bg-slate-800 dark:border-slate-700 ${errors.state ? "border-red-400" : "border-border"}`}
           >
             <option value="">Select</option>
             {US_STATES.map((s) => (

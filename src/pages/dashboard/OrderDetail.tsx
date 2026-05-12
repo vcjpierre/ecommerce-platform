@@ -79,7 +79,7 @@ export default function OrderDetail() {
             {order.items.map((item, i) => (
               <tr key={i} className="border-t border-border">
                 <td className="px-4 py-3 flex items-center gap-3">
-                  <div className="w-10 h-12 rounded overflow-hidden bg-white border border-border shrink-0">
+                  <div className="w-10 h-12 rounded overflow-hidden bg-white border border-border shrink-0 dark:bg-slate-800 dark:border-slate-700">
                     <img src={item.image} alt="" className="w-full h-full object-cover" />
                   </div>
                   <span className="font-medium text-brand">{item.name}</span>

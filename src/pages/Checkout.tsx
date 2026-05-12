@@ -134,7 +134,7 @@ export default function Checkout() {
             <div className="space-y-3 max-h-64 overflow-y-auto">
               {state.items.map((item) => (
                 <div key={`${item.productId}-${item.size}`} className="flex gap-3">
-                  <div className="w-14 h-16 shrink-0 rounded-md overflow-hidden bg-white border border-border">
+                  <div className="w-14 h-16 shrink-0 rounded-md overflow-hidden bg-white border border-border dark:bg-slate-800 dark:border-slate-700">
                     <img src={item.image} alt={item.name} className="w-full h-full object-cover" />
                   </div>
                   <div className="flex-1 min-w-0">

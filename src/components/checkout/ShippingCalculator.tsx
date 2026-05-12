@@ -27,7 +27,7 @@ export default function ShippingCalculator({
         <select
           value={region}
           onChange={(e) => onRegionChange(e.target.value as Region)}
-          className="w-full border border-border rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand/20 bg-white"
+          className="w-full border border-border rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand/20 bg-white dark:bg-slate-800 dark:border-slate-700"
         >
           {regions.map((r) => (
             <option key={r.value} value={r.value}>{r.label}</option>
