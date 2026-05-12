@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --color-brand: #1a1a2e;
+  --color-brand-light: #16213e;
+  --color-accent: #e94560;
+  --color-accent-hover: #d63851;
+  --color-surface: #f8f9fa;
+  --color-border: #e2e8f0;
+  --color-muted: #64748b;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
