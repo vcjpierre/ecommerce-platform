@@ -23,7 +23,7 @@ export default function PaymentSelector({ value, onChange, cardErrors }: Props) 
             key={m.value}
             className={`flex items-center gap-3 border rounded-lg px-4 py-3 cursor-pointer transition-colors ${
               value === m.value
-                ? "border-brand bg-brand/5"
+                ? "border-brand bg-brand/5 dark:border-slate-500 dark:bg-slate-700/20"
                 : "border-border hover:border-brand/30"
             }`}
           >

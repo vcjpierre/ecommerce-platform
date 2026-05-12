@@ -41,7 +41,7 @@ export default function OrderTimeline({ order }: Props) {
               <div className="flex flex-col items-center">
                 <div
                   className={`w-5 h-5 rounded-full flex items-center justify-center shrink-0 ${
-                    done ? "bg-brand" : "bg-gray-200"
+                    done ? "bg-brand dark:bg-slate-600" : "bg-gray-200 dark:bg-slate-600"
                   }`}
                 >
                   {done && (
@@ -51,7 +51,7 @@ export default function OrderTimeline({ order }: Props) {
                   )}
                 </div>
                 {!isLast && (
-                  <div className={`w-0.5 h-8 ${done && currentIdx !== i ? "bg-brand" : "bg-gray-200"}`} />
+                  <div className={`w-0.5 h-8 ${done && currentIdx !== i ? "bg-brand dark:bg-slate-600" : "bg-gray-200 dark:bg-slate-700"}`} />
                 )}
               </div>
               <div className="pb-6">

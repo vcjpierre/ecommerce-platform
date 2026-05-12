@@ -43,7 +43,7 @@ export default function AdminProducts() {
           </select>
           <Link
             to="/admin/products/new"
-            className="bg-brand hover:bg-brand-light text-white px-4 py-1.5 rounded-lg text-sm font-semibold transition-colors"
+            className="bg-brand hover:bg-brand-light text-white px-4 py-1.5 rounded-lg text-sm font-semibold transition-colors dark:bg-slate-700 dark:hover:bg-slate-600"
           >
             + New Product
           </Link>

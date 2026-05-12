@@ -22,7 +22,7 @@ export default function Pagination({ current, total, onPage }: Props) {
           onClick={() => onPage(i + 1)}
           className={`w-8 h-8 flex items-center justify-center rounded text-sm font-medium transition-colors ${
             current === i + 1
-              ? "bg-brand text-white"
+              ? "bg-brand text-white dark:bg-slate-700"
               : "border border-border text-muted hover:text-brand"
           }`}
         >

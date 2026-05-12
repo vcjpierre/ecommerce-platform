@@ -60,7 +60,7 @@ export default function Settings() {
           required
           className="w-full border border-border rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand/20"
         />
-        <button type="submit" className="bg-brand hover:bg-brand-light text-white px-5 py-2 rounded-lg text-sm font-semibold transition-colors">
+        <button type="submit" className="bg-brand hover:bg-brand-light text-white px-5 py-2 rounded-lg text-sm font-semibold transition-colors dark:bg-slate-700 dark:hover:bg-slate-600">
           Update Password
         </button>
       </form>
@@ -89,7 +89,7 @@ export default function Settings() {
             className="w-full border border-border rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand/20"
           />
         </div>
-        <button type="submit" className="bg-brand hover:bg-brand-light text-white px-5 py-2 rounded-lg text-sm font-semibold transition-colors">
+        <button type="submit" className="bg-brand hover:bg-brand-light text-white px-5 py-2 rounded-lg text-sm font-semibold transition-colors dark:bg-slate-700 dark:hover:bg-slate-600">
           Save Address
         </button>
       </form>

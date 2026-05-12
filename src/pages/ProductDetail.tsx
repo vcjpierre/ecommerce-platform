@@ -151,7 +151,7 @@ export default function ProductDetail() {
             <button
               onClick={handleAddToCart}
               disabled={!size || outOfStock}
-              className="w-full bg-brand hover:bg-brand-light disabled:bg-gray-300 text-white py-3.5 rounded-lg text-sm font-semibold transition-colors"
+              className="w-full bg-brand hover:bg-brand-light disabled:bg-gray-300 text-white py-3.5 rounded-lg text-sm font-semibold transition-colors dark:bg-slate-700 dark:hover:bg-slate-600 dark:disabled:bg-slate-600"
             >
               {outOfStock ? "Out of Stock" : size ? `Add to Cart — $${totalPrice.toFixed(2)}` : "Select a Size"}
             </button>

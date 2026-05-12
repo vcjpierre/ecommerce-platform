@@ -26,7 +26,7 @@ export default function AdminLayout() {
               end={l.to === "/admin"}
               className={({ isActive }) =>
                 `flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-colors ${
-                  isActive ? "bg-brand text-white" : "text-muted hover:text-brand hover:bg-surface"
+                  isActive ? "bg-brand text-white dark:bg-slate-700" : "text-muted hover:text-brand hover:bg-surface dark:hover:bg-slate-800"
                 }`
               }
             >

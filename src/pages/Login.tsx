@@ -75,7 +75,7 @@ export default function Login() {
           <button
             type="submit"
             disabled={submitting}
-            className="w-full bg-brand hover:bg-brand-light disabled:bg-gray-300 text-white py-2.5 rounded-lg text-sm font-semibold transition-colors"
+            className="w-full bg-brand hover:bg-brand-light disabled:bg-gray-300 text-white py-2.5 rounded-lg text-sm font-semibold transition-colors dark:bg-slate-700 dark:hover:bg-slate-600 dark:disabled:bg-slate-600"
           >
             {submitting ? "Signing in..." : "Sign In"}
           </button>

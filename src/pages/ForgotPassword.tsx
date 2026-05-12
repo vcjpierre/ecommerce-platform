@@ -42,7 +42,7 @@ export default function ForgotPassword() {
             </div>
             <button
               type="submit"
-              className="w-full bg-brand hover:bg-brand-light text-white py-2.5 rounded-lg text-sm font-semibold transition-colors"
+              className="w-full bg-brand hover:bg-brand-light text-white py-2.5 rounded-lg text-sm font-semibold transition-colors dark:bg-slate-700 dark:hover:bg-slate-600"
             >
               Send Reset Link
             </button>

@@ -14,7 +14,7 @@ export default function DashboardLayout() {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
       <div className="flex items-center gap-3 mb-8">
-        <div className="w-10 h-10 rounded-full bg-brand/10 flex items-center justify-center text-brand font-bold text-sm">
+        <div className="w-10 h-10 rounded-full bg-brand/10 flex items-center justify-center text-brand font-bold text-sm dark:bg-slate-700/30 dark:text-slate-300">
           {user?.name?.charAt(0) ?? "U"}
         </div>
         <div>
@@ -33,8 +33,8 @@ export default function DashboardLayout() {
               className={({ isActive }) =>
                 `flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-colors ${
                   isActive
-                    ? "bg-brand text-white"
-                    : "text-muted hover:text-brand hover:bg-surface"
+                    ? "bg-brand text-white dark:bg-slate-700"
+                    : "text-muted hover:text-brand hover:bg-surface dark:hover:bg-slate-800"
                 }`
               }
             >

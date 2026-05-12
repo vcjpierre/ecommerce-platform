@@ -27,7 +27,7 @@ export default function SizeSelector({ sizes, selected, onChange }: Props) {
             onClick={() => onChange(s)}
             className={`min-w-[48px] h-10 rounded-lg border text-sm font-medium transition-colors ${
               selected === s
-                ? "border-brand bg-brand text-white"
+                ? "border-brand bg-brand text-white dark:border-slate-500 dark:bg-slate-700"
                 : "border-border text-muted hover:border-brand hover:text-brand"
             }`}
           >

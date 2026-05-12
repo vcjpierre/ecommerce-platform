@@ -104,7 +104,7 @@ export default function AdminNewProduct() {
           />
         </div>
 
-        <button type="submit" className="bg-brand hover:bg-brand-light text-white px-6 py-2.5 rounded-lg text-sm font-semibold transition-colors">
+        <button type="submit" className="bg-brand hover:bg-brand-light text-white px-6 py-2.5 rounded-lg text-sm font-semibold transition-colors dark:bg-slate-700 dark:hover:bg-slate-600">
           Create Product
         </button>
       </form>
